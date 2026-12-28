@@ -1,0 +1,10 @@
+{
+  "name": "reel-loop",
+  "version": "1.1.0",
+  "description": "Plan, build, score and fix short videos for small accounts. One clear test per post, and no winner until the views can back it up.",
+  "author": { "name": "Bennett Santus", "url": "https://github.com/bennettsantus" },
+  "homepage": "https://github.com/bennettsantus/reel-loop",
+  "repository": "https://github.com/bennettsantus/reel-loop",
+  "license": "MIT",
+  "keywords": ["claude-skill", "instagram-reels", "tiktok", "youtube-shorts", "short-form-video", "hooks", "content-strategy", "ab-testing"]
+}

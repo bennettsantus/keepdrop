@@ -1,0 +1,12 @@
+{
+  "name": "reel-loop",
+  "owner": { "name": "Bennett Santus", "url": "https://github.com/bennettsantus" },
+  "metadata": { "description": "Reel Loop: plan, build, score and fix short videos for small accounts." },
+  "plugins": [
+    {
+      "name": "reel-loop",
+      "source": "./",
+      "description": "Plan, build, score and fix Instagram Reels, TikToks and YouTube Shorts with a test loop built for small accounts."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: reel-loop
-description: Plan, score and fix short videos for Instagram Reels, TikTok and YouTube Shorts, using a test loop built for small accounts. Use when the user wants a reel idea, a hook, a script or a posting plan, shares numbers from a post, asks why a video flopped, asks which of two versions won, or wants to know what to post next.
+description: Plan, build, score and fix short videos for Instagram Reels, TikTok and YouTube Shorts, using a test loop built for small accounts. Use when the user wants a reel idea, a hook, a script, a posting plan or a simple reel made from code, shares numbers from a post, asks why a video flopped, asks which of two versions won, or wants to know what to post next.
 ---
 
 # Reel Loop
@@ -14,6 +14,8 @@ Small accounts can't copy a viral page and can't trust one good day. This skill 
 | A hook, script, idea or plan | Part 1 |
 | To read numbers, or pick a winner | Part 2 |
 | To know why a post flopped | Part 3 |
+| To make the video | `references/build.md` |
+| To get started from zero | The two week plan in `references/playbook.md` |
 
 If the user has a test board, read it first. If not, copy `assets/test-board.md` and fill it in as you go. If the topic is health, money, legal or anything for kids, read `references/careful-topics.md` before writing.
 
@@ -22,7 +24,7 @@ If the user has a test board, read it first. If not, copy `assets/test-board.md`
 1. **Name the viewer and their moment.** One sentence. "Someone who just got back to the gym after 3 weeks off" works. "Fitness people" doesn't.
 2. **Start from a result.** Say which past post this one builds on, what is different, and what number would prove it wrong. No past posts? Say it's a first try.
 3. **Write 3 hooks, each a different type.** See the hook types below. Run each through the opening check. Pick one and say why.
-4. **Write the script.** Put a picture next to every line. Get to the first real point by second 4. End on the payoff, not after it.
+4. **Write the script.** Pick a shape from `references/playbook.md`. Put a picture next to every line. Get to the first real point by second 4. End on the payoff, not after it.
 5. **Pick one ask.** Save, a simple question, send, or comment a word. One per post. If you promise something in a DM, it has to be real and someone has to send it.
 6. **Name the one test.** Change one thing: the hook, the picture, the length, the ask or the time. Everything else stays the same as the post it's compared with.
 7. **Show the user the full post before it goes anywhere.** The video plan, on-screen text, caption and time. Never post or schedule without a clear yes.
@@ -37,6 +39,8 @@ If the user has a test board, read it first. If not, copy `assets/test-board.md`
 | Twist | He blamed X. It was Y. |
 | Choice | A or B? You have 5 seconds. |
 | Open question | I asked 20 people one thing. Only 2 got it right. |
+
+There are 12 to fill in, in `references/playbook.md`.
 
 Rules for hooks:
 
@@ -86,7 +90,7 @@ Then report in this order:
 3. Test results: win, tie, or too few views to tell.
 4. The next post, built from that.
 
-Update the test board. Move winners to "Build on these" and losers to "Stop doing".
+Update the test board. Move winners to "Build on these" and losers to "Stop doing". If a test went wrong because of how it was run, write down what happened, why it's a problem and what changes next time.
 
 ## Part 3: Find out why it flopped
 

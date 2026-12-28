@@ -1,22 +1,197 @@
+<div align="center">
+
 # Reel Loop
 
-A Claude skill for small accounts that want to know why a short video worked.
+**Build short videos, test them, and learn what works, even with 200 views.**
 
-Most reel advice comes from pages with millions of views. When your posts get a few hundred, one lucky day can look like a formula. Reel Loop plans one clear test per post, scores it after 48 hours, and only calls a winner when the numbers can back it up.
+A free Claude skill for small accounts. It helps you make the reel, run a fair test and build the next one from the result.
 
-Works for Instagram Reels, TikTok and YouTube Shorts.
+[![License: MIT](https://img.shields.io/badge/license-MIT-7fe8a4?style=flat-square)](LICENSE)
+[![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-ffe08f?style=flat-square)](skills/reel-loop/SKILL.md)
+[![Reels, TikTok, Shorts](https://img.shields.io/badge/made%20for-Reels%20%C2%B7%20TikTok%20%C2%B7%20Shorts-ff7a70?style=flat-square)](#the-strategy)
+
+<img src="docs/img/hero.gif" width="720" alt="Two phones show the same video with different openings. Phone A opens on a still card that says 5 lifting tips. Phone B opens on muscle fibers shrinking over 10 weeks off. At 23 views, A looks better. At 200 views, B wins with a 34 percent skip rate against 46 percent.">
+
+<sub>At 23 views, the worse opening looks better. Reel Loop waits until the numbers can back it up.</sub>
+
+[Start](#start-in-one-minute) · [Strategy](#the-strategy) · [Two week plan](#your-first-two-weeks) · [Our tests](#what-our-tests-showed) · [Learning log](docs/learning-log.md)
+
+</div>
+
+## Start in one minute
+
+```bash
+npx skills add bennettsantus/reel-loop
+```
+
+Then ask Claude:
+
+> Plan a reel for my bakery about why sourdough goes flat.
+
+You get 3 hooks, the first 3 seconds frame by frame, a script with a picture for every line, a caption, and one clear test. [See a full example](examples/plan.md).
+
+<details>
+<summary><b>Other ways to install</b></summary>
+
+<br>
+
+**Claude Code plugin**
+
+```text
+/plugin marketplace add bennettsantus/reel-loop
+/plugin install reel-loop@reel-loop
+```
+
+**Claude app**
+
+Download this repo, zip the `skills/reel-loop` folder, and upload it as a skill. Anthropic keeps the current steps here: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+**By hand**
+
+```bash
+git clone https://github.com/bennettsantus/reel-loop
+mkdir -p ~/.claude/skills
+cp -r reel-loop/skills/reel-loop ~/.claude/skills/
+```
+
+</details>
 
 ## What it does
 
-- **Plans a post.** Three hooks, an 8 point check on the first 3 seconds, a script where every line has a picture, and one ask.
-- **Scores a post.** Reads the hook, the video and the ending ask separately, so you know which part to change.
-- **Calls tests honestly.** Win, tie, or too few views to tell.
-- **Fixes a flop.** Finds the one change that matters most and rewrites it.
-- **Keeps a test board.** One page with what to build on, what to stop, what's running and what's next.
+| Part | What you get |
+|---|---|
+| **Build** | Hooks, scripts and a small kit that [makes a reel from code](#5-build-the-opening-first) |
+| **Test** | One clear change per post, scored after 48 hours |
+| **Learn** | A one page board of what to keep and what to stop, and a [log of what we got wrong](docs/learning-log.md) |
+
+Most reel advice comes from pages with millions of views. On a small account, one lucky day can look like a formula. So don't copy a formula. Run a loop:
+
+**Plan** one test → **post** it → **score** it after 48 hours → **keep or drop** it → build the next post from the result.
+
+## The strategy
+
+### 1. Pick one person and one moment
+
+"Fitness people" is a topic. "Someone who just got back to the gym after 3 weeks off" is a moment. People stop for moments.
+
+### 2. Write 3 hooks, each a different type
+
+| Type | Example |
+|---|---|
+| Something happened to you | You stopped lifting. Here's what changed. |
+| Two things that don't match | You came back to the gym. Your bench didn't. |
+| Wrong belief | The scale can't tell fat from muscle. |
+| Twist | He blamed the flour. It was the fridge. |
+
+Keep it to about 9 words, and make sure the video answers it. The playbook has [12 to fill in](skills/reel-loop/references/playbook.md#2-write-the-hook).
+
+### 3. Win the first 3 seconds
+
+<img src="docs/img/first-3-seconds.png" width="720" alt="Four frames of one opening. At 0 seconds the picture is already moving. At half a second the first words appear. At one and a half seconds something changes. At 3 seconds the viewer wants the rest.">
+
+Look at your frames at 0, 0.5, 1.5 and 3 seconds. If the first and last look the same, fix that before anything else. In our own reels, the opening was the biggest problem.
+
+### 4. Keep one picture changing
+
+Our best reel stays on one picture and changes it, instead of cutting to a new scene on every line. Get to the first real point by second 4. End on the payoff, not after it.
+
+### 5. Build the opening first
+
+Make the four opening frames before the rest of the video, and fix them until they pass. It's the cheapest place to find out an idea doesn't work.
+
+You can film it, record your screen, use AI video, or draw it with code. The skill comes with a small pixel kit that made the pictures on this page. It needs Node and ffmpeg.
+
+```bash
+cd skills/reel-loop/assets/pixel-kit
+node reel.mjs --opening opening.png   # the 4 frames to check
+node reel.mjs reel.mp4                # a 7 second vertical reel, silent
+```
+
+The [build guide](skills/reel-loop/references/build.md) covers all four ways and how to make your own scene.
+
+### 6. Make one ask that fits the job
+
+| Job of the post | Ask | Judge it by |
+|---|---|---|
+| Reach new people | Send it, or follow for part 2 | Skip rate, sends, follows |
+| Build trust | Save it, or answer a question | Percent watched, saves, real comments |
+| Get action | One next step, like commenting a word | Replies, clicks, signups |
+
+### 7. Change one thing at a time
+
+The hook, the picture, the length, the ask or the time. Write down what you're comparing it with before you post. If two things change at once, you won't know which one did it.
+
+### 8. Score it after 48 hours
+
+**The opening.** Skip rate is the share of viewers who leave in the first few seconds. Lower is better.
+
+| Skip rate | What to do |
+|---|---|
+| Under 40% | Use this opening's shape on your next 3 posts |
+| 40 to 59% | Keep the topic, sharpen the hook |
+| 60% or more | Change the first frame and first line |
+
+**The rest of the video.** Read the retention curve from left to right and fix only the first big drop.
+
+<img src="docs/img/retention-curve.png" width="720" alt="An example retention curve over 30 seconds with five numbered points: a cliff at 3 seconds, a slide until 10 seconds, a sudden step down at 15 seconds, a bump up at 20 seconds and a drop near the end.">
+
+| Spot | What it means | Fix |
+|---|---|---|
+| 1 | A cliff in the first 3 seconds | The hook or first frame |
+| 2 | A steep slide after it | Cut the slow setup |
+| 3 | A sudden step down | One bad moment. Open the video at that second |
+| 4 | A bump up | People replayed it. Put that part earlier next time |
+| 5 | A drop near the end | It already felt over. End sooner |
+
+**The winner.** Don't call one until both versions have enough views. At 50 views each, two equal videos still look 10 or more points apart [about 37% of the time](docs/learning-log.md#our-bar-for-a-winner-was-too-low).
+
+| Gap in skip rate | Views needed on each |
+|---|---|
+| 10 points | About 200 |
+| 15 points | About 90 |
+| 20 points | About 50 |
+
+These cutoffs come from one small account. Treat them as a starting point and move them as your numbers improve.
+
+## Your first two weeks
+
+| When | Do |
+|---|---|
+| Day 1 | Pick one viewer. Write 5 moments and 10 hooks. Copy the [test board](skills/reel-loop/assets/test-board.md) |
+| Week 1 | Post 4 videos with 4 hook types. Keep the length and look the same |
+| Day 8 | Score them. Find the opening with the lowest skip rate |
+| Week 2 | Use that opening's shape on 3 new topics. Then repost your best video with a new first 3 seconds |
+| Day 15 | Score again. Pick one thing to keep and one to stop |
+
+Two weeks won't prove much on a small account. It gives you a baseline to beat.
+
+## What to ask it
+
+| Say this | You get |
+|---|---|
+| "Write 3 hooks for a video about ____" | 3 types, each checked against the first 3 seconds |
+| "Here are my last 10 posts" and the numbers | What to build on, what to stop, and the next post |
+| "This got a 78% skip rate. Why?" | The one change that matters most, written out |
+| "Did version B win?" | Win, tie, or too few views to tell |
+| "Set up my first two weeks" | A plan and a test board |
+
+You can also score a spreadsheet yourself. It needs Python 3 and nothing else.
+
+```bash
+python3 skills/reel-loop/scripts/score.py examples/posts.csv
+```
+
+```text
+Hook test: You killed your starter wins: 24 points lower skip than 3 sourdough tips
+Opening test: No winner yet. Starts on the cut against Starts on the title: too early,
+12 points apart but needs about 137 views on each
+```
+
+The numbers in `examples` are made up to show the format.
 
 ## What our tests showed
 
-These are from one small account for a peptide and GLP-1 tracking app, December 2026. Skip rate is the share of viewers who leave in the first few seconds, so lower is better.
+From one small account for a peptide and GLP-1 tracking app. Last updated December 28, 2026.
 
 | What we tried | Result | What we did |
 |---|---|---|
@@ -27,41 +202,28 @@ These are from one small account for a peptide and GLP-1 tracking app, December 
 
 One account and small numbers. Use them as examples of how to read a test, not as rules for your niche.
 
-## Install
+## What's in here
 
-**Claude Code**
+| Path | What it is |
+|---|---|
+| [`skills/reel-loop/SKILL.md`](skills/reel-loop/SKILL.md) | What Claude follows |
+| [`references/playbook.md`](skills/reel-loop/references/playbook.md) | The full strategy, hooks to fill in and 4 script shapes |
+| [`references/build.md`](skills/reel-loop/references/build.md) | Four ways to make the video, and the order that saves time |
+| [`references/scoring.md`](skills/reel-loop/references/scoring.md) | Cutoffs and how to read a curve |
+| [`references/careful-topics.md`](skills/reel-loop/references/careful-topics.md) | Rules for health, money and legal topics |
+| [`assets/test-board.md`](skills/reel-loop/assets/test-board.md) | A one page board to copy |
+| [`scripts/score.py`](skills/reel-loop/scripts/score.py) | Scores a CSV and calls the tests |
+| [`assets/pixel-kit`](skills/reel-loop/assets/pixel-kit) | Makes a vertical reel from code |
+| [`docs/learning-log.md`](docs/learning-log.md) | What went wrong, why, and what we changed |
 
-```bash
-git clone https://github.com/bennettsantus/reel-loop
-mkdir -p ~/.claude/skills
-cp -r reel-loop/reel-loop ~/.claude/skills/
-```
+## Help make it better
 
-**Claude app**
+This is a working project, not a finished one. We use it on our own posts and update it when a test changes our mind.
 
-Download this repo, zip the inner `reel-loop` folder, and upload it as a skill. Anthropic keeps the current steps here: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
-
-## Try it
-
-- "Plan a reel for my bakery about why sourdough goes flat."
-- "Here are my last 10 posts. What should I build on and what should I stop?"
-- "This reel got a 78% skip rate. What's wrong with the opening?"
-- "I posted two hooks on the same video. Did one win?"
-
-## Score a batch from the command line
-
-Needs Python 3 and nothing else.
-
-```bash
-python3 reel-loop/scripts/score.py examples/posts.csv
-```
-
-The numbers in `examples/posts.csv` are made up to show the format.
+Ran a test? [Share the result](https://github.com/bennettsantus/reel-loop/issues/new?template=share-a-result.md), even if it lost. Results that disagree with ours are the most useful.
 
 ## Credits
 
 The opening check started from [claude-virality-skill](https://github.com/Ootto-AI/claude-virality-skill) by Ootto, MIT licensed. We rewrote it and changed the parts our own tests disagreed with. Their license is in [NOTICE](NOTICE).
 
-Made by Ben Santus while building [Peptide AI](https://peptideai.co).
-
-MIT licensed.
+Made by Ben Santus while building [Peptide AI](https://peptideai.co). MIT licensed.
