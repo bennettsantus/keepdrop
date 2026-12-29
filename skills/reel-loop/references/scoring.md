@@ -46,6 +46,29 @@ A version wins when both are true:
 
 Anything else is a tie or too early. Run it again in a different slot. These counts are a rough guide, since the same person can view a post twice.
 
+Those numbers fit two posts. They tell you which of those two did better, and nothing about the next one.
+
+## Testing a type, not a pair
+
+To learn if a kind of hook or look works for you, compare groups of posts. Use new topics and new footage each time.
+
+| Posts of each type | What it takes | How often luck does that |
+|---|---|---|
+| 3 | Every post of one type beats every post of the other | About 1 in 10. Call it a lead |
+| 4 or more | The same | About 1 in 35 or less. Call it a win |
+
+The middle posts should also be at least 10 points apart. If the groups overlap, it's a tie so far.
+
+In the CSV, give the posts the same `test` name and use the type as the `version`. The script does the rest.
+
+## Held back is not the same as lost
+
+Instagram says a trial reel may get limited reach if it detects that you've shared the same content before. It doesn't say how close is too close, and we found no official word on normal reels.
+
+- Don't test by posting the same video twice on one platform with a new opening. A held back copy looks like a losing test.
+- If one version sits near zero while the others climb, don't score it. Check the app for a notice, and run the test again with new footage.
+- Write a new caption every time.
+
 ## Reading a retention curve
 
 Go in order and fix only the first big drop.

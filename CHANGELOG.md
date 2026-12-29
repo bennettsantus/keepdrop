@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.0, December 28, 2026
+
+- Works for any business. Each one gets its own profile and test board.
+- Added a distribution guide: picking channels, finding the leak and a weekly review.
+- New way to test: compare types over several posts, with new footage. `score.py` now handles groups.
+- Added `addsounds.py`. It puts sound effects on a video at exact times and keeps track of licenses and credits.
+- Dropped the advice to repost a video with a new opening, since copies can be held back.
+
 ## 1.2.0, December 28, 2026
 
 - Added `roughcut.py`, which cuts pauses, filler words and repeated lines out of a talking video and makes captions.

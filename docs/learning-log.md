@@ -16,8 +16,17 @@ This is a small, manual version of what a recommendation system does: try someth
 | Wait for about 200 views | Telling signal from noise |
 | Keep a one page test board | Memory between runs |
 | Compare with every similar post, not the best one | Avoiding cherry-picked data |
+| Treat a result from one business as a lead in the next | Not assuming a model works on new data |
 
 ## What went wrong so far
+
+### Our cleanest test might get blocked
+
+**What happened.** We planned to post the same video twice with two different openings, so only the opening changed. Then we read that Instagram may limit a trial reel if it detects you've shared the same content before. It doesn't say if that covers normal reels, or how close is too close.
+
+**Why it's a problem.** If the second copy gets held back, it looks like it lost. The platform changed the result, not the opening.
+
+**What changed.** We compare types instead of twins: 3 or 4 posts of each kind, with new topics and new footage. It's slower and messier, but it answers a better question. A twin test tells you which of two posts did better. A group test tells you what to do next time.
 
 ### Our bar for a winner was too low
 

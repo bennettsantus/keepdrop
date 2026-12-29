@@ -37,7 +37,7 @@ const frames = [], N = 128;
 for (let f = 0; f < N; f++) {
   const c = new Canvas(240, 170), t = (f / N) * .56, n = Math.max(1, Math.min(200, Math.round(200 * Math.max(0, (f - 4) / 88))));
   c.rect(0, 0, 240, 170, INK.bg);
-  c.center('SAME VIDEO, TWO OPENINGS', 120, 7, INK.white);
+  c.center('ONE TOPIC, TWO OPENINGS', 120, 7, INK.white);
   phone(c, 30, 24, 58, 88, card);
   c.center('5', 59, 42, hex('#5b4f45'), { k: 3 }); c.center('LIFTING', 59, 70, hex('#5b4f45')); c.center('TIPS', 59, 81, hex('#5b4f45'));
   const sc = scene(t); phone(c, 152, 24, 58, 88, (x, y) => sc(x - 40, y - 46));

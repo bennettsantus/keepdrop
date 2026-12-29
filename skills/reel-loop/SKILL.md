@@ -1,33 +1,40 @@
 ---
 name: reel-loop
-description: Plan, build, score and fix short videos for Instagram Reels, TikTok and YouTube Shorts, using a test loop built for small accounts. Use when the user wants a reel idea, a hook, a script, a posting plan or a simple reel made from code, wants a talking video cut down, shares numbers from a post, asks why a video flopped, asks which of two versions won, or wants to know what to post next.
+description: Plan, build, test and improve content and distribution for any business, product, app, service or personal brand, with short video at the center. Use when the user wants a reel idea, hook, script or posting plan, asks which channels to focus on or how to reach customers, wants a talking video cut down or a simple reel made from code, shares numbers from a post, asks why something flopped or which version won, or starts marketing something new.
 ---
 
 # Reel Loop
 
-Small accounts can't copy a viral page and can't trust one good day. This skill runs a loop instead: plan one test, post it, score it, then build the next post from the result.
+Small accounts can't copy a viral page and can't trust one good day. This skill runs a loop instead: plan one test, post it, score it, then build the next post from the result. It works for any business, because everything about the business lives in its own profile.
 
-## Which part to run
+## Start here, every time
 
-| The user wants | Run |
+1. **Which business is this for?** If the user has more than one and it isn't clear, ask. Never guess.
+2. **Read its profile and test board.** They may be files, project docs or earlier messages. If there's no profile, make one with `references/any-business.md`. Don't make the user fill in a form when they came for one hook: ask who it's for and what you should know, do the job, then offer to save a profile.
+3. **Pick the part that fits.**
+
+| The user wants | Use |
 |---|---|
 | A hook, script, idea or plan | Part 1 |
 | To read numbers, or pick a winner | Part 2 |
-| To know why a post flopped | Part 3 |
+| To know why something flopped | Part 3 |
+| To choose channels, reach customers or plan the month | `references/distribution.md` |
+| To set up a new business or personal brand | `references/any-business.md` |
 | To make the video | `references/build.md` |
 | To cut a talking video | `references/build.md`, then `scripts/roughcut.py`. Show the list of cuts before making them |
+| To add sound effects | The Sound section of `references/build.md`, then `scripts/addsounds.py` |
 | To get started from zero | The two week plan in `references/playbook.md` |
 
-If the user has a test board, read it first. If not, copy `assets/test-board.md` and fill it in as you go. If the topic is health, money, legal or anything for kids, read `references/careful-topics.md` before writing.
+If the topic is health, money, legal or anything for kids, read `references/careful-topics.md` before writing.
 
 ## Part 1: Plan a post
 
-1. **Name the viewer and their moment.** One sentence. "Someone who just got back to the gym after 3 weeks off" works. "Fitness people" doesn't.
+1. **Name the viewer and their moment.** One sentence, from the profile. "Someone who just got back to the gym after 3 weeks off" works. "Fitness people" doesn't.
 2. **Start from a result.** Say which past post this one builds on, what is different, and what number would prove it wrong. No past posts? Say it's a first try.
 3. **Write 3 hooks, each a different type.** See the hook types below. Run each through the opening check. Pick one and say why.
 4. **Write the script.** Pick a shape from `references/playbook.md`. Put a picture next to every line. Get to the first real point by second 4. End on the payoff, not after it.
-5. **Pick one ask.** Save, a simple question, send, or comment a word. One per post. If you promise something in a DM, it has to be real and someone has to send it.
-6. **Name the one test.** Change one thing: the hook, the picture, the length, the ask or the time. Everything else stays the same as the post it's compared with.
+5. **Pick one ask.** Save, a simple question, send, or comment a word. It should lead toward the next step in the profile. One per post. If you promise something in a DM, it has to be real and someone has to send it.
+6. **Name the one test.** Change one thing: the hook type, the look, the length, the ask or the time. Use new footage each time. Don't repost the same video with a new opening on the same platform, because it can be held back as a copy and look like a loser. Compare types over several posts instead. See `references/scoring.md`.
 7. **Show the user the full post before it goes anywhere.** The video plan, on-screen text, caption and time. Never post or schedule without a clear yes.
 
 ### Hook types
@@ -104,6 +111,7 @@ If the user can't share frames or numbers, ask for the one that would settle it.
 
 ## Rules that don't bend
 
+- Never mix businesses. Keep each one's numbers, customers and plans out of the others.
 - Never call a winner the views can't support. "Too few views to tell" is a real answer.
 - Never invent a stat, a result, a review or a customer.
 - Never promise a post will go viral.
@@ -113,6 +121,7 @@ If the user can't share frames or numbers, ask for the one that would settle it.
 ## Output for a plan
 
 ```
+BUSINESS:
 VIEWER AND MOMENT:
 BUILDS ON:            past post and its number
 TEST:                 the one change, what it's compared with, what would prove it wrong

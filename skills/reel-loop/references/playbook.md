@@ -62,6 +62,8 @@ Pick a shape:
 
 **Wrong belief, 10 to 20 seconds.** Say the belief. Show the thing that breaks it. Say what to do instead.
 
+**List, 10 to 20 seconds.** One steady shot of you working, with the list on top. Give each item a number, a name, a few words on why and a short clip of it. End on the ask. You can film the shot once in 5 minutes, but film a new one for the next list. [An example by raycfu](https://www.instagram.com/reel/DgbGANVBN5A/).
+
 **Short loop, about 7 seconds.** One line, one moving shot, and an ending that lands back on the first frame.
 
 For all of them:
@@ -92,15 +94,17 @@ For all of them:
 | Build trust | Save it, or answer a simple question | Percent watched, saves, real comments |
 | Get action | One next step, like commenting a word | Replies, clicks, signups |
 
-If you offer something for a comment, have it ready and send it.
+If you offer something for a comment, have it ready and send it. Then don't read those comments as interest. People are typing the word to get the thing, so count how many use it or take the next step.
 
 Don't kill a trust post because a reach post got more views. They had different jobs.
 
 ## 7. Post it as a test
 
-- Change one thing: the hook, the picture, the length, the ask or the time.
+- Change one thing: the hook type, the look, the length, the ask or the time.
 - Before posting, write down what you're comparing it with and what number would prove you wrong.
-- Post the two versions on different days in the same time slot.
+- Use new footage for each version. Posting the same video twice with a new opening can get the second one held back as a copy. More in [scoring.md](scoring.md#held-back-is-not-the-same-as-lost).
+- Post the versions on different days in the same time slot.
+- To learn if a type works, post 3 or 4 of each type and compare the groups.
 - Check each platform on its own. One of our videos got about 1,800 views on Instagram and 32 on YouTube.
 
 ## 8. Build the next post
@@ -120,11 +124,11 @@ About 4 posts a week. Post more if you can keep the quality up.
 
 | When | Do | You're looking for |
 |---|---|---|
-| Day 1 | Pick one viewer. Write 5 moments and 10 hooks. Copy the [test board](../assets/test-board.md) | A list you'd want to watch |
+| Day 1 | Fill in a [business profile](../assets/business-profile.md). Write 5 moments and 10 hooks. Copy the [test board](../assets/test-board.md) | A list you'd want to watch |
 | Week 1 | Post 4 videos with 4 different hook types. Keep the length and look the same | A baseline, not a winner |
 | Day 8 | Score them. Skip any under 50 views | The opening with the lowest skip rate |
 | Week 2, posts 1 to 3 | Use that opening's shape on 3 new topics | Does it hold up more than once? |
-| Week 2, post 4 | Repost your best video with a new first 3 seconds | Your first real test |
+| Week 2, post 4 | Remake your best idea with new footage and a different kind of opening | Is it the idea or the opening? |
 | Day 15 | Score again and update the board | One thing to keep, one to stop |
 
 Two weeks won't prove much on a small account. It gives you a baseline, and that's what makes week 3 useful.

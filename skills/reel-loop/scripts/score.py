@@ -6,11 +6,13 @@ Usage: python3 score.py posts.csv
 Required columns: post, views, skip_pct
 Optional columns: test, version, length_s, avg_watch_s, saves, sends, comments
 
-Rows that share a "test" name are compared with each other on skip rate.
+Rows that share a "test" name are compared with each other on skip rate. If a version
+has more than one post, whole groups are compared, which says more about the next post.
 Cutoffs are starting points. Change the constants to fit your account.
 """
 import csv
 import math
+import statistics
 import sys
 
 MIN_VIEWS = 50        # below this, don't read the post at all
@@ -19,6 +21,8 @@ SKIP_BAD = 60         # at or above this, change the opening
 WATCHED_LOW = 25      # percent watched that points at a weak middle
 WIN_GAP = 10          # points of skip rate a winner needs
 NOISE = 2             # how many standard errors the gap must clear
+LEAD_POSTS = 3        # posts of each type before a group can be a lead
+WIN_POSTS = 4         # posts of each type before a group can be a win
 
 
 class BadInput(Exception):
@@ -115,9 +119,32 @@ def label(post):
     return post["version"] or post["post"]
 
 
+def judge_groups(groups):
+    """Compare types of post. A type leads when all its posts beat all of the other's."""
+    usable = {name: [p["skip"] for p in posts if p["views"] >= MIN_VIEWS] for name, posts in groups.items()}
+    order = sorted(usable, key=lambda n: statistics.median(usable[n]) if usable[n] else 101)
+    facts = ", ".join(f"{n} {statistics.median(usable[n]):.0f}% over {len(usable[n])}" if usable[n] else f"{n} has no post with {MIN_VIEWS} views"
+                      for n in order)
+    fewest = min(len(s) for s in usable.values())
+    if fewest < LEAD_POSTS:
+        return f"Too early, needs {LEAD_POSTS} posts of each. Middle skip rate: {facts}"
+    best, rest = order[0], order[1:]
+    apart = all(max(usable[best]) < min(usable[o]) for o in rest)
+    gap = min(statistics.median(usable[o]) for o in rest) - statistics.median(usable[best])
+    if not apart or gap < WIN_GAP:
+        return f"Tie so far, the groups overlap. Middle skip rate: {facts}"
+    word = "wins" if fewest >= WIN_POSTS else "leads"
+    return f"{best} {word}, every post beat the others. Middle skip rate: {facts}"
+
+
 def judge(versions):
-    if len(versions) < 2:
+    groups = {}
+    for p in versions:
+        groups.setdefault(p["version"] or p["post"], []).append(p)
+    if len(groups) < 2:
         return "Only one version so far"
+    if any(len(g) > 1 for g in groups.values()):
+        return judge_groups(groups)
     ranked = sorted(versions, key=lambda p: p["skip"])
     results = [(other, *compare(ranked[0], other)) for other in ranked[1:]]
     if all(winner is ranked[0] for _, winner, _ in results):

@@ -4,13 +4,13 @@
 
 **Build short videos, test them, and learn what works, even with 200 views.**
 
-A free Claude skill for small accounts. It helps you make the reel, run a fair test and build the next one from the result.
+A free Claude skill for any small account: a personal brand, a service, a product or an app. It helps you make the reel, run a fair test and build the next one from the result.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-7fe8a4?style=flat-square)](LICENSE)
 [![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-ffe08f?style=flat-square)](skills/reel-loop/SKILL.md)
 [![Reels, TikTok, Shorts](https://img.shields.io/badge/made%20for-Reels%20%C2%B7%20TikTok%20%C2%B7%20Shorts-ff7a70?style=flat-square)](#the-strategy)
 
-<img src="docs/img/hero.gif" width="720" alt="Two phones show the same video with different openings. Phone A opens on a still card that says 5 lifting tips. Phone B opens on muscle fibers shrinking over 10 weeks off. At 23 views, A looks better. At 200 views, B wins with a 34 percent skip rate against 46 percent.">
+<img src="docs/img/hero.gif" width="720" alt="Two phones show reels on one topic with different openings. Phone A opens on a still card that says 5 lifting tips. Phone B opens on muscle fibers shrinking over 10 weeks off. At 23 views, A looks better. At 200 views, B wins with a 34 percent skip rate against 46 percent.">
 
 <sub>At 23 views, the worse opening looks better. Reel Loop waits until the numbers can back it up.</sub>
 
@@ -60,9 +60,21 @@ cp -r reel-loop/skills/reel-loop ~/.claude/skills/
 
 | Part | What you get |
 |---|---|
-| **Build** | Hooks, scripts, a tool that [cuts a talking video](skills/reel-loop/references/build.md#cutting-a-talking-video), and a kit that [makes a reel from code](#5-build-the-opening-first) |
+| **Build** | Hooks, scripts, tools that [cut a talking video](skills/reel-loop/references/build.md#cutting-a-talking-video) and [add sound effects](skills/reel-loop/references/build.md#sound), and a kit that [makes a reel from code](#5-build-the-opening-first) |
 | **Test** | One clear change per post, scored after 48 hours |
 | **Learn** | A one page board of what to keep and what to stop, and a [log of what we got wrong](docs/learning-log.md) |
+
+## Use it for any business
+
+Each business gets its own [profile](skills/reel-loop/assets/business-profile.md): who buys, the moment they start looking, the proof you can show, what you can't say, and the one number that matters. The loop stays the same and the profile does the rest.
+
+> Set up a profile for my window cleaning business, then plan my first week.
+
+It also helps you pick [where to put your effort](skills/reel-loop/references/distribution.md): short video, search, communities, email, partners, outreach or ads.
+
+Run more than one? Each keeps its own profile and test board, so results never get mixed.
+
+## Why a loop
 
 Most reel advice comes from pages with millions of views. On a small account, one lucky day can look like a formula. So don't copy a formula. Run a loop:
 
@@ -125,7 +137,9 @@ The [build guide](skills/reel-loop/references/build.md) covers how to get `words
 
 ### 7. Change one thing at a time
 
-The hook, the picture, the length, the ask or the time. Write down what you're comparing it with before you post. If two things change at once, you won't know which one did it.
+The hook type, the look, the length, the ask or the time. Write down what you're comparing it with before you post. If two things change at once, you won't know which one did it.
+
+Use new footage for each version. Instagram says a trial reel may get less reach if it looks like something you've already shared, and [a held back copy looks like a losing test](skills/reel-loop/references/scoring.md#held-back-is-not-the-same-as-lost).
 
 ### 8. Score it after 48 hours
 
@@ -157,16 +171,18 @@ The hook, the picture, the length, the ask or the time. Write down what you're c
 | 15 points | About 90 |
 | 20 points | About 50 |
 
+That compares two posts. To learn if a type of hook works for you, post 3 or 4 of each type and [compare the groups](skills/reel-loop/references/scoring.md#testing-a-type-not-a-pair).
+
 These cutoffs come from one small account. Treat them as a starting point and move them as your numbers improve.
 
 ## Your first two weeks
 
 | When | Do |
 |---|---|
-| Day 1 | Pick one viewer. Write 5 moments and 10 hooks. Copy the [test board](skills/reel-loop/assets/test-board.md) |
+| Day 1 | Fill in a [profile](skills/reel-loop/assets/business-profile.md). Write 5 moments and 10 hooks. Copy the [test board](skills/reel-loop/assets/test-board.md) |
 | Week 1 | Post 4 videos with 4 hook types. Keep the length and look the same |
 | Day 8 | Score them. Find the opening with the lowest skip rate |
-| Week 2 | Use that opening's shape on 3 new topics. Then repost your best video with a new first 3 seconds |
+| Week 2 | Use that opening's shape on 3 new topics. Then remake your best idea with new footage and a different kind of opening |
 | Day 15 | Score again. Pick one thing to keep and one to stop |
 
 Two weeks won't prove much on a small account. It gives you a baseline to beat.
@@ -180,6 +196,8 @@ Two weeks won't prove much on a small account. It gives you a baseline to beat.
 | "This got a 78% skip rate. Why?" | The one change that matters most, written out |
 | "Did version B win?" | Win, tie, or too few views to tell |
 | "Set up my first two weeks" | A plan and a test board |
+| "Where should I focus to get customers?" | One main channel, one support, and a small test for each |
+| "Set up a profile for my new business" | A few questions, then a profile you can reuse |
 
 You can also score a spreadsheet yourself. It needs Python 3 and nothing else.
 
@@ -225,11 +243,15 @@ One account and small numbers. Use them as examples of how to read a test, not a
 |---|---|
 | [`skills/reel-loop/SKILL.md`](skills/reel-loop/SKILL.md) | What Claude follows |
 | [`references/playbook.md`](skills/reel-loop/references/playbook.md) | The full strategy, hooks to fill in and 4 script shapes |
+| [`references/any-business.md`](skills/reel-loop/references/any-business.md) | What changes for a service, a product, an app or a person |
+| [`references/distribution.md`](skills/reel-loop/references/distribution.md) | Picking channels, finding the leak and a weekly review |
 | [`references/build.md`](skills/reel-loop/references/build.md) | Four ways to make the video, and the order that saves time |
 | [`references/scoring.md`](skills/reel-loop/references/scoring.md) | Cutoffs and how to read a curve |
 | [`references/careful-topics.md`](skills/reel-loop/references/careful-topics.md) | Rules for health, money and legal topics |
+| [`assets/business-profile.md`](skills/reel-loop/assets/business-profile.md) | One page about the business, to copy |
 | [`assets/test-board.md`](skills/reel-loop/assets/test-board.md) | A one page board to copy |
 | [`scripts/score.py`](skills/reel-loop/scripts/score.py) | Scores a CSV and calls the tests |
+| [`scripts/addsounds.py`](skills/reel-loop/scripts/addsounds.py) | Puts sound effects on a video at exact times and saves the credits you owe |
 | [`scripts/roughcut.py`](skills/reel-loop/scripts/roughcut.py) | Cuts pauses, filler words and repeated lines, and makes captions |
 | [`assets/pixel-kit`](skills/reel-loop/assets/pixel-kit) | Makes a vertical reel from code |
 | [`docs/learning-log.md`](docs/learning-log.md) | What went wrong, why, and what we changed |

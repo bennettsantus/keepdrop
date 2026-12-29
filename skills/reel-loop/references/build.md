@@ -77,3 +77,24 @@ These steps came from [a reel by aidendjohnston](https://www.instagram.com/reel/
 - Put sounds on the changes, not under everything.
 - Keep music well below the voice.
 - Only use sounds and music you have the rights to. Songs from games, shows and films usually aren't free to use.
+
+Four steps:
+
+1. **List the moments.** Watch it on mute. Write down the time of each cut, tap, card or number that lands. Most short videos need 4 to 8 sounds.
+2. **Get the sounds.** Search [Openverse](https://openverse.org) for sound effects and filter for CC0, which needs no credit. Or make them with [earshot](https://github.com/Leonxlnx/earshot), a free tool that builds sounds in code. We haven't tested earshot ourselves, so read its page before you install it.
+3. **Put them on the video.** Make a list and run the script. It checks the licenses you wrote down, places each sound and saves the credits you owe.
+
+```text
+time,file,volume,license,credit
+0.0,sounds/whoosh.wav,-8,cc0,
+2.4,sounds/pop.wav,-12,cc-by,"Pop by Sam, freesound.org/..., CC BY 4.0"
+```
+
+```bash
+python3 scripts/addsounds.py cues.csv
+python3 scripts/addsounds.py cues.csv video.mp4 out.mp4
+```
+
+4. **Listen on a phone.** If you notice a sound more than the thing it goes with, turn it down 6 dB or take it out. Claude can place a sound but can't hear if it feels right.
+
+The idea of splitting it into timing, finding and checking came from [a reel by jaytonburnett](https://www.instagram.com/reel/DfzwscexBOa/). The script is our own.
