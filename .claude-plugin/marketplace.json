@@ -1,12 +1,12 @@
 {
-  "name": "reel-loop",
+  "name": "keepdrop",
   "owner": { "name": "Bennett Santus", "url": "https://github.com/bennettsantus" },
-  "metadata": { "description": "Reel Loop: plan, build, score and fix short videos for small accounts." },
+  "metadata": { "description": "Plan, make, test and improve content for any business. It remembers what worked, drops the rest and picks the next test." },
   "plugins": [
     {
-      "name": "reel-loop",
+      "name": "keepdrop",
       "source": "./",
-      "description": "Plan, build, test and improve short videos and distribution for any small business or personal brand."
+      "description": "Plan, make, test and improve content for any business. It remembers what worked, drops the rest and picks the next test."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 How we're building the loop, and what broke along the way. Newest lessons go at the top of the list.
 
-This is a small, manual version of what a recommendation system does: try something, measure it, change the next try. No model is being trained. It's a person and Claude running a feedback loop by hand, with very little data. That's what makes it interesting, because most of the hard parts show up right away.
+This is a small version of what a recommendation system does: try something, measure it, change the next try. A small statistical model now suggests the next hook type, but people still make the calls, with very little data. That's what makes it interesting, because most of the hard parts show up right away.
 
 ## The loop, in machine learning terms
 
@@ -91,4 +91,4 @@ Want to try a real model? Read [what to do first](ideas.md#before-you-train-a-mo
 
 ## Add an entry
 
-Use the same three lines: what happened, why it's a problem, what changed. Losing tests count. If a rule changes because of it, update the [playbook](../skills/reel-loop/references/playbook.md) in the same commit.
+Use the same three lines: what happened, why it's a problem, what changed. Losing tests count. If a rule changes because of it, update the [playbook](../skills/keepdrop/references/playbook.md) in the same commit.

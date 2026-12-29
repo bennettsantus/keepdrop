@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.0, December 29, 2026
+
+- Reel Loop is now KeepDrop, and the skill lives in `skills/keepdrop`.
+- Added `keepdrop.py`, a memory for each business. Claude reads one short brief, not the whole history.
+- A run can't finish while a post is unscored, a lesson is missing or a winner isn't being reused.
+- At most 3 open tests and 10 current rules. A new rule replaces the old one.
+- Added the main goal, checked once a week.
+- Good and bad skip rates move to the account's own numbers after 12 scored posts.
+
 ## 2.2.0, December 28, 2026
 
 - Added a page of [ideas we collected](docs/ideas.md), what we know about each and how to test it.

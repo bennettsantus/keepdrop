@@ -1,13 +1,13 @@
 // Draws every picture in the README. Run: node art/build.mjs
 import { fileURLToPath } from 'node:url';
-import { Canvas, INK, dither, hex, phone, save } from '../skills/reel-loop/assets/pixel-kit/pixel.mjs';
-import { scene, size, weeks } from '../skills/reel-loop/assets/pixel-kit/muscle.mjs';
+import { Canvas, INK, dither, hex, phone, save } from '../skills/keepdrop/assets/pixel-kit/pixel.mjs';
+import { scene, size, weeks } from '../skills/keepdrop/assets/pixel-kit/muscle.mjs';
 const out = n => fileURLToPath(new URL(`../docs/img/${n}`, import.meta.url));
 const sh = { shadow: INK.dark };
 
 // ---------- hero: two openings, 200 viewers each ----------
 // The skips are a made-up example: 92 of 200 for A, 68 of 200 for B, in a random order.
-// The verdict uses the same rule as skills/reel-loop/scripts/score.py.
+// The verdict uses the same rule as skills/keepdrop/scripts/score.py.
 function verdict(a, b, n) {
   if (n < 50) return 'few';
   const p = a / n, q = b / n, gap = Math.abs(p - q);

@@ -1,0 +1,9 @@
+business,platform,posted_at,hook,hook_type,look,topic,ask,test,version,notes,length_s,held_back,measured_at,views,skip_pct,avg_watch_s,saves,sends,comments,hold_pct
+Example Bakery,Instagram,2026-11-01 12:00,Your starter died in the fridge,something-happened,,,,Hook types,something-happened,,20,,2026-11-03 12:00,420,34,6,,,,
+Example Bakery,Instagram,2026-11-02 12:00,3 sourdough tips,list,,,,Hook types,list,,20,,2026-11-04 12:00,390,58,6,,,,
+Example Bakery,Instagram,2026-11-03 12:00,Your loaf came out flat,something-happened,,,,Hook types,something-happened,,20,,2026-11-05 12:00,260,41,6,,,,
+Example Bakery,Instagram,2026-11-04 12:00,5 tools every baker needs,list,,,,Hook types,list,,20,,2026-11-06 12:00,180,63,6,,,,
+Example Bakery,Instagram,2026-11-05 12:00,You forgot the salt,something-happened,,,,Hook types,something-happened,,20,,2026-11-07 12:00,510,38,6,,,,
+Example Bakery,Instagram,2026-11-06 12:00,"7 flours, ranked",list,,,,Hook types,list,,20,,2026-11-08 12:00,205,55,6,,,,
+Example Bakery,Instagram,2026-11-07 12:00,"""I only bake on Sundays""",quote,,,,,,,20,,2026-11-09 12:00,610,71,6,,,,
+Example Bakery,Instagram,2026-11-08 12:00,Shop tour,,,,,,,,20,,2026-11-10 12:00,34,66,6,,,,

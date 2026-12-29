@@ -1,20 +1,21 @@
 ---
-name: reel-loop
-description: Plan, build, test and improve content and distribution for any business, product, app, service or personal brand, with short video at the center. Use when the user wants a reel idea, hook, script or posting plan, asks which channels to focus on or how to reach customers, wants a talking video cut down or a simple reel made from code, shares numbers from a post, asks why something flopped or which version won, or starts marketing something new.
+name: keepdrop
+description: Plan, build, test and improve content and distribution for any business, product, app, service or personal brand, with short video at the center. Use when the user wants a reel idea, hook, script or posting plan, asks which channels to focus on or how to reach customers, wants a talking video cut down or a simple reel made from code, shares numbers from a post, asks why something flopped or which version won, starts marketing something new, or wants a daily or weekly content run.
 ---
 
-# Reel Loop
+# KeepDrop
 
 Small accounts can't copy a viral page and can't trust one good day. This skill runs a loop instead: plan one test, post it, score it, then build the next post from the result. It works for any business, because everything about the business lives in its own profile.
 
 ## Start here, every time
 
 1. **Which business is this for?** If the user has more than one and it isn't clear, ask. Never guess.
-2. **Read its profile and test board.** They may be files, project docs or earlier messages. If there's no profile, make one with `references/any-business.md`. Don't make the user fill in a form when they came for one hook: ask who it's for and what you should know, do the job, then offer to save a profile.
+2. **Read its brief.** Run `python3 scripts/keepdrop.py brief --business NAME`. It's one short page with the goal, the rules, what works and what's due. Trust it over what you remember. If you can't run scripts here, use the profile and test board instead. If there's no profile, make one with `references/any-business.md`. Don't make the user fill in a form when they came for one hook: ask who it's for and what you should know, do the job, then offer to save a profile.
 3. **Pick the part that fits.**
 
 | The user wants | Use |
 |---|---|
+| A full session, or to plan several posts | A run, below |
 | A hook, script, idea or plan | Part 1 |
 | To read numbers, or pick a winner | Part 2 |
 | To know why something flopped | Part 3 |
@@ -26,6 +27,21 @@ Small accounts can't copy a viral page and can't trust one good day. This skill 
 | To get started from zero | The two week plan in `references/playbook.md` |
 
 If the topic is health, money, legal or anything for kids, read `references/careful-topics.md` before writing.
+
+## A run
+
+`scripts/keepdrop.py` holds each business's memory in `~/.keepdrop`, on the user's computer. New business? Start with `setup --business NAME --goal WHAT`, then save its hard limits with `rule add`.
+
+1. `run start --business NAME --plan N`, where N is how many new posts to plan. It prints what's open.
+2. **Score.** Get the real numbers for each `score` item and save them with `result`. Never estimate one.
+3. **Learn.** One `lesson` per scored post: keep, change, drop or unclear, with its number.
+4. **Choose.** `suggest` gives hook types to try. `library list` has shapes to reuse.
+5. **Plan.** Follow Part 1, then save the 3 hooks with `plan`. Half of the new posts have to copy a winner with one change, using `pick --builds-on ID --change WHAT`.
+6. **Pick.** The user picks. Save their final wording with `pick`.
+7. **Post.** Only after a clear yes. Then `posted`.
+8. `run finish`. It refuses while anything is open. If something can't be done, use `run skip ITEM --why "..."` and tell the user. Never say a run is done unless `run finish` said so.
+
+Keep the memory small. Don't reread old posts, logs or chats to plan. When a rule changes, use `rule replace`, not a second rule. `--ban "word, word"` on a rule blocks any hook that uses those words. It can't judge meaning, so check the other rules yourself.
 
 ## Part 1: Plan a post
 
@@ -99,7 +115,7 @@ Then report in this order:
 3. Test results: win, tie, or too few views to tell.
 4. The next post, built from that.
 
-Update the test board. Move winners to "Build on these" and losers to "Stop doing". If a test went wrong because of how it was run, write down what happened, why it's a problem and what changes next time.
+Save each result and lesson with `keepdrop.py`. If you're using a test board instead, move winners to "Build on these" and losers to "Stop doing". If a test went wrong because of how it was run, write down what happened, why it's a problem and what changes next time.
 
 ## Part 3: Find out why it flopped
 

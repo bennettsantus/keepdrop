@@ -1,18 +1,18 @@
 <div align="center">
 
-# Reel Loop
+# KeepDrop
 
-**Build short videos, test them, and learn what works, even with 200 views.**
+**Keep what works. Drop the rest. Know what to post next.**
 
-A free Claude skill for any small account: a personal brand, a service, a product or an app. It helps you make the reel, run a fair test and build the next one from the result.
+A free Claude skill for any small account: a personal brand, a service, a product or an app. It helps you make the video, run a fair test and build the next one from the result.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-7fe8a4?style=flat-square)](LICENSE)
-[![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-ffe08f?style=flat-square)](skills/reel-loop/SKILL.md)
+[![Agent skill](https://img.shields.io/badge/agent%20skill-SKILL.md-ffe08f?style=flat-square)](skills/keepdrop/SKILL.md)
 [![Reels, TikTok, Shorts](https://img.shields.io/badge/made%20for-Reels%20%C2%B7%20TikTok%20%C2%B7%20Shorts-ff7a70?style=flat-square)](#the-strategy)
 
 <img src="docs/img/hero.gif" width="720" alt="Two phones show reels on one topic with different openings. Phone A opens on a still card that says 5 lifting tips. Phone B opens on muscle fibers shrinking over 10 weeks off. At 23 views, A looks better. At 200 views, B wins with a 34 percent skip rate against 46 percent.">
 
-<sub>At 23 views, the worse opening looks better. Reel Loop waits until the numbers can back it up.</sub>
+<sub>At 23 views, the worse opening looks better. KeepDrop waits until the numbers can back it up.</sub>
 
 [Start](#start-in-one-minute) · [Strategy](#the-strategy) · [Two week plan](#your-first-two-weeks) · [Our tests](#what-our-tests-showed) · [Learning log](docs/learning-log.md)
 
@@ -21,7 +21,7 @@ A free Claude skill for any small account: a personal brand, a service, a produc
 ## Start in one minute
 
 ```bash
-npx skills add bennettsantus/reel-loop
+npx skills add bennettsantus/keepdrop
 ```
 
 Then ask Claude:
@@ -38,20 +38,20 @@ You get 3 hooks, the first 3 seconds frame by frame, a script with a picture for
 **Claude Code plugin**
 
 ```text
-/plugin marketplace add bennettsantus/reel-loop
-/plugin install reel-loop@reel-loop
+/plugin marketplace add bennettsantus/keepdrop
+/plugin install keepdrop@keepdrop
 ```
 
 **Claude app**
 
-Download this repo, zip the `skills/reel-loop` folder, and upload it as a skill. Anthropic keeps the current steps here: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Download this repo, zip the `skills/keepdrop` folder, and upload it as a skill. Anthropic keeps the current steps here: [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 **By hand**
 
 ```bash
-git clone https://github.com/bennettsantus/reel-loop
+git clone https://github.com/bennettsantus/keepdrop
 mkdir -p ~/.claude/skills
-cp -r reel-loop/skills/reel-loop ~/.claude/skills/
+cp -r keepdrop/skills/keepdrop ~/.claude/skills/
 ```
 
 </details>
@@ -60,19 +60,33 @@ cp -r reel-loop/skills/reel-loop ~/.claude/skills/
 
 | Part | What you get |
 |---|---|
-| **Build** | Hooks, scripts, tools that [cut a talking video](skills/reel-loop/references/build.md#cutting-a-talking-video) and [add sound effects](skills/reel-loop/references/build.md#sound), and a kit that [makes a reel from code](#5-build-the-opening-first) |
+| **Build** | Hooks, scripts, tools that [cut a talking video](skills/keepdrop/references/build.md#cutting-a-talking-video) and [add sound effects](skills/keepdrop/references/build.md#sound), and a kit that [makes a reel from code](#5-build-the-opening-first) |
 | **Test** | One clear change per post, scored after 48 hours |
-| **Learn** | A one page board of what to keep and what to stop, and a [log of what we got wrong](docs/learning-log.md) |
+| **Learn** | A [memory](#a-memory-that-stays-small) for each business, and a [log of what we got wrong](docs/learning-log.md) |
+
+## A memory that stays small
+
+More posts shouldn't mean more to read. KeepDrop saves each post as one row, and Claude reads a brief of 3,000 characters at most: the goal, the rules, what works, what doesn't and what's due.
+
+> Run my weekly content session for the bakery.
+
+- **It won't skip steps.** A session can't finish with an unscored post or a missing lesson, unless you give a reason.
+- **It reuses winners.** Half of the new posts have to copy one, with one change.
+- **It stays focused.** 3 open tests and 10 rules at most. A new rule replaces the old one.
+- **It adapts.** Everyone starts with the same hooks and cutoffs. After 12 scored posts on a platform, the cutoffs come from your own numbers.
+- **It's private.** Everything stays in `~/.keepdrop` on your computer.
+
+The model behind it is small on purpose. It pulls hook types with few posts toward your average, so one lucky post doesn't win. `check` tells you if it beats a simple median yet.
 
 ## Use it for any business
 
-Each business gets its own [profile](skills/reel-loop/assets/business-profile.md): who buys, the moment they start looking, the proof you can show, what you can't say, and the one number that matters. The loop stays the same and the profile does the rest.
+Each business gets its own [profile](skills/keepdrop/assets/business-profile.md): who buys, the moment they start looking, the proof you can show, what you can't say, and the one number that matters. The loop stays the same and the profile does the rest.
 
 > Set up a profile for my window cleaning business, then plan my first week.
 
-It also helps you pick [where to put your effort](skills/reel-loop/references/distribution.md): short video, search, communities, email, partners, outreach or ads.
+It also helps you pick [where to put your effort](skills/keepdrop/references/distribution.md): short video, search, communities, email, partners, outreach or ads.
 
-Run more than one? Each keeps its own profile and test board, so results never get mixed.
+Run more than one? Each keeps its own memory, so results never get mixed.
 
 ## Why a loop
 
@@ -95,7 +109,7 @@ Most reel advice comes from pages with millions of views. On a small account, on
 | Wrong belief | The scale can't tell fat from muscle. |
 | Twist | He blamed the flour. It was the fridge. |
 
-Keep it to about 9 words, and make sure the video answers it. The playbook has [12 to fill in](skills/reel-loop/references/playbook.md#2-write-the-hook).
+Keep it to about 9 words, and make sure the video answers it. The playbook has [12 to fill in](skills/keepdrop/references/playbook.md#2-write-the-hook).
 
 ### 3. Win the first 3 seconds
 
@@ -114,7 +128,7 @@ Make the four opening frames before the rest of the video, and fix them until th
 You can film it, record your screen, use AI video, or draw it with code. The skill comes with a small pixel kit that made the pictures on this page. It needs Node and ffmpeg.
 
 ```bash
-cd skills/reel-loop/assets/pixel-kit
+cd skills/keepdrop/assets/pixel-kit
 node reel.mjs --opening opening.png   # the 4 frames to check
 node reel.mjs reel.mp4                # a 7 second vertical reel, silent
 ```
@@ -122,10 +136,10 @@ node reel.mjs reel.mp4                # a 7 second vertical reel, silent
 Talking to camera? Film one messy take. This cuts the pauses, the ums and the lines you said twice, and adds captions:
 
 ```bash
-python3 skills/reel-loop/scripts/roughcut.py take.mp4 words.json cut.mp4 --captions
+python3 skills/keepdrop/scripts/roughcut.py take.mp4 words.json cut.mp4 --captions
 ```
 
-The [build guide](skills/reel-loop/references/build.md) covers how to get `words.json`, all four ways to make a video, and how to draw your own scene.
+The [build guide](skills/keepdrop/references/build.md) covers how to get `words.json`, all four ways to make a video, and how to draw your own scene.
 
 ### 6. Make one ask that fits the job
 
@@ -139,7 +153,7 @@ The [build guide](skills/reel-loop/references/build.md) covers how to get `words
 
 The hook type, the look, the length, the ask or the time. Write down what you're comparing it with before you post. If two things change at once, you won't know which one did it.
 
-Use new footage for each version. Instagram says a trial reel may get less reach if it looks like something you've already shared, and [a held back copy looks like a losing test](skills/reel-loop/references/scoring.md#held-back-is-not-the-same-as-lost).
+Use new footage for each version. Instagram says a trial reel may get less reach if it looks like something you've already shared, and [a held back copy looks like a losing test](skills/keepdrop/references/scoring.md#held-back-is-not-the-same-as-lost).
 
 ### 8. Score it after 48 hours
 
@@ -171,7 +185,7 @@ Use new footage for each version. Instagram says a trial reel may get less reach
 | 15 points | About 90 |
 | 20 points | About 50 |
 
-That compares two posts. To learn if a type of hook works for you, post 3 or 4 of each type and [compare the groups](skills/reel-loop/references/scoring.md#testing-a-type-not-a-pair).
+That compares two posts. To learn if a type of hook works for you, post 3 or 4 of each type and [compare the groups](skills/keepdrop/references/scoring.md#testing-a-type-not-a-pair).
 
 These cutoffs come from one small account. Treat them as a starting point and move them as your numbers improve.
 
@@ -179,7 +193,7 @@ These cutoffs come from one small account. Treat them as a starting point and mo
 
 | When | Do |
 |---|---|
-| Day 1 | Fill in a [profile](skills/reel-loop/assets/business-profile.md). Write 5 moments and 10 hooks. Copy the [test board](skills/reel-loop/assets/test-board.md) |
+| Day 1 | Fill in a [profile](skills/keepdrop/assets/business-profile.md). Write 5 moments and 10 hooks. Copy the [test board](skills/keepdrop/assets/test-board.md) |
 | Week 1 | Post 4 videos with 4 hook types. Keep the length and look the same |
 | Day 8 | Score them. Find the opening with the lowest skip rate |
 | Week 2 | Use that opening's shape on 3 new topics. Then remake your best idea with new footage and a different kind of opening |
@@ -202,7 +216,7 @@ Two weeks won't prove much on a small account. It gives you a baseline to beat.
 You can also score a spreadsheet yourself. It needs Python 3 and nothing else.
 
 ```bash
-python3 skills/reel-loop/scripts/score.py examples/posts.csv
+python3 skills/keepdrop/scripts/score.py examples/posts.csv
 ```
 
 ```text
@@ -241,20 +255,21 @@ One account and small numbers. Use them as examples of how to read a test, not a
 
 | Path | What it is |
 |---|---|
-| [`skills/reel-loop/SKILL.md`](skills/reel-loop/SKILL.md) | What Claude follows |
-| [`references/playbook.md`](skills/reel-loop/references/playbook.md) | The full strategy, hooks to fill in and 4 script shapes |
-| [`references/any-business.md`](skills/reel-loop/references/any-business.md) | What changes for a service, a product, an app or a person |
-| [`references/distribution.md`](skills/reel-loop/references/distribution.md) | Picking channels, finding the leak and a weekly review |
-| [`references/build.md`](skills/reel-loop/references/build.md) | Four ways to make the video, and the order that saves time |
-| [`references/scoring.md`](skills/reel-loop/references/scoring.md) | Cutoffs and how to read a curve |
-| [`references/careful-topics.md`](skills/reel-loop/references/careful-topics.md) | Rules for health, money and legal topics |
-| [`assets/business-profile.md`](skills/reel-loop/assets/business-profile.md) | One page about the business, to copy |
-| [`assets/posts-template.csv`](skills/reel-loop/assets/posts-template.csv) | One row per post, ready for the scoring script |
-| [`assets/test-board.md`](skills/reel-loop/assets/test-board.md) | A one page board to copy |
-| [`scripts/score.py`](skills/reel-loop/scripts/score.py) | Scores a CSV and calls the tests |
-| [`scripts/addsounds.py`](skills/reel-loop/scripts/addsounds.py) | Puts sound effects on a video at exact times and saves the credits you owe |
-| [`scripts/roughcut.py`](skills/reel-loop/scripts/roughcut.py) | Cuts pauses, filler words and repeated lines, and makes captions |
-| [`assets/pixel-kit`](skills/reel-loop/assets/pixel-kit) | Makes a vertical reel from code |
+| [`skills/keepdrop/SKILL.md`](skills/keepdrop/SKILL.md) | What Claude follows |
+| [`references/playbook.md`](skills/keepdrop/references/playbook.md) | The full strategy, hooks to fill in and 4 script shapes |
+| [`references/any-business.md`](skills/keepdrop/references/any-business.md) | What changes for a service, a product, an app or a person |
+| [`references/distribution.md`](skills/keepdrop/references/distribution.md) | Picking channels, finding the leak and a weekly review |
+| [`references/build.md`](skills/keepdrop/references/build.md) | Four ways to make the video, and the order that saves time |
+| [`references/scoring.md`](skills/keepdrop/references/scoring.md) | Cutoffs and how to read a curve |
+| [`references/careful-topics.md`](skills/keepdrop/references/careful-topics.md) | Rules for health, money and legal topics |
+| [`assets/business-profile.md`](skills/keepdrop/assets/business-profile.md) | One page about the business, to copy |
+| [`assets/posts-template.csv`](skills/keepdrop/assets/posts-template.csv) | One row per post, ready for the scoring script |
+| [`assets/test-board.md`](skills/keepdrop/assets/test-board.md) | A one page board to copy |
+| [`scripts/keepdrop.py`](skills/keepdrop/scripts/keepdrop.py) | The memory. Run it with `-h` to see every command |
+| [`scripts/score.py`](skills/keepdrop/scripts/score.py) | Scores a CSV and calls the tests |
+| [`scripts/addsounds.py`](skills/keepdrop/scripts/addsounds.py) | Puts sound effects on a video at exact times and saves the credits you owe |
+| [`scripts/roughcut.py`](skills/keepdrop/scripts/roughcut.py) | Cuts pauses, filler words and repeated lines, and makes captions |
+| [`assets/pixel-kit`](skills/keepdrop/assets/pixel-kit) | Makes a vertical reel from code |
 | [`docs/ideas.md`](docs/ideas.md) | Advice we collected, what we know about it and how to test it |
 | [`docs/learning-log.md`](docs/learning-log.md) | What went wrong, why, and what we changed |
 
@@ -262,7 +277,7 @@ One account and small numbers. Use them as examples of how to read a test, not a
 
 This is a working project, not a finished one. We use it on our own posts and update it when a test changes our mind.
 
-Ran a test? [Share the result](https://github.com/bennettsantus/reel-loop/issues/new?template=share-a-result.md), even if it lost. Results that disagree with ours are the most useful.
+Ran a test? [Share the result](https://github.com/bennettsantus/keepdrop/issues/new?template=share-a-result.md), even if it lost. Results that disagree with ours are the most useful.
 
 ## Credits
 

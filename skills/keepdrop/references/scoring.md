@@ -1,6 +1,6 @@
 # Scoring
 
-These cutoffs come from one small account. They are a starting point, not platform rules. Move them as your own numbers improve.
+These cutoffs come from one small account. They are a starting point, not platform rules. `keepdrop.py` replaces the skip rate cutoffs with the account's own best and worst third once a platform has 12 scored posts.
 
 ## When to read a post
 

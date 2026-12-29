@@ -1,0 +1,23 @@
+kind,type,text
+hook,something-happened,You stopped ____. Here's what changed.
+hook,something-happened,You came back to ____. Your ____ didn't.
+hook,loss,You lost ____. Here's what went with it.
+hook,wrong-belief,____ can't tell ____ from ____.
+hook,wrong-belief,You've been ____ for the wrong reason.
+hook,twist,He blamed ____. It was ____.
+hook,waste,Are you wasting your ____?
+hook,choice,____ or ____? You have 5 seconds.
+hook,countdown,100 people try ____. One makes it.
+hook,open-question,I asked 20 people ____. Only 2 got it right.
+hook,superpower,You wake up and can see everyone's ____.
+hook,warning,"Before you ____, check this."
+script,explainer,"Explainer, 15 to 30 seconds: Hook. The first real point by second 4. Two or three steps. One surprising last fact."
+story,story,"Story, 30 to 45 seconds: A problem in the first 2 seconds. Something goes wrong each time the hero nearly wins. The biggest turn comes in the last quarter."
+script,wrong-belief,"Wrong belief, 10 to 20 seconds: Say the belief. Show the thing that breaks it. Say what to do instead."
+script,list,"List, 10 to 20 seconds: One steady shot of you working, with the list on top. Give each item a number, a name, a few words on why and a short clip of it. End on the ask. You can film the shot once in 5 minutes, but film a new one for the next list."
+script,short-loop,"Short loop, about 7 seconds: One line, one moving shot, and an ending that lands back on the first frame."
+ask,,Send it to someone
+ask,,Follow for part 2
+ask,,Save it
+ask,,Answer a simple question
+ask,,Comment a word

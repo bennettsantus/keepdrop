@@ -1,6 +1,6 @@
 # Example plan
 
-What Reel Loop gives back when you ask for a plan. The bakery and its numbers are made up.
+What KeepDrop gives back when you ask for a plan. The bakery and its numbers are made up.
 
 > Plan a reel for my bakery about why sourdough goes flat. My last sourdough post got 390 views and a 58% skip rate. It opened on a title card that said "3 sourdough tips".
 
