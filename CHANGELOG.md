@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0, December 28, 2026
+
+- Added `roughcut.py`, which cuts pauses, filler words and repeated lines out of a talking video and makes captions.
+- Added a guide to cutting a talking video.
+- Added skip rates by hook type, and a hook record on the test board.
+
 ## 1.1.0, December 28, 2026
 
 - New README with the full strategy, a two week starter plan and pictures drawn in code.

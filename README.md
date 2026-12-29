@@ -60,7 +60,7 @@ cp -r reel-loop/skills/reel-loop ~/.claude/skills/
 
 | Part | What you get |
 |---|---|
-| **Build** | Hooks, scripts and a small kit that [makes a reel from code](#5-build-the-opening-first) |
+| **Build** | Hooks, scripts, a tool that [cuts a talking video](skills/reel-loop/references/build.md#cutting-a-talking-video), and a kit that [makes a reel from code](#5-build-the-opening-first) |
 | **Test** | One clear change per post, scored after 48 hours |
 | **Learn** | A one page board of what to keep and what to stop, and a [log of what we got wrong](docs/learning-log.md) |
 
@@ -107,7 +107,13 @@ node reel.mjs --opening opening.png   # the 4 frames to check
 node reel.mjs reel.mp4                # a 7 second vertical reel, silent
 ```
 
-The [build guide](skills/reel-loop/references/build.md) covers all four ways and how to make your own scene.
+Talking to camera? Film one messy take. This cuts the pauses, the ums and the lines you said twice, and adds captions:
+
+```bash
+python3 skills/reel-loop/scripts/roughcut.py take.mp4 words.json cut.mp4 --captions
+```
+
+The [build guide](skills/reel-loop/references/build.md) covers how to get `words.json`, all four ways to make a video, and how to draw your own scene.
 
 ### 6. Make one ask that fits the job
 
@@ -200,6 +206,17 @@ From one small account for a peptide and GLP-1 tracking app. Last updated Decemb
 | A direct ask for the app against a soft one | 346 views against 472, almost no saves or sends on either | Called it a tie |
 | "Send this to a friend" on most posts | About 3 sends in total | One ask per post, and we rotate it |
 
+**Hooks by type.** The middle skip rate for every reel with 50 or more Instagram views, through December 27.
+
+| Hook type | Posts | Middle skip rate |
+|---|---|---|
+| "You" plus something that happened | 3 | 38% |
+| A running list, like "things only lifters do" | 5 | 44% |
+| Something a person would say, in quotation marks | 24 | 67% |
+| "If you..." or naming the group | 3 | 76% |
+
+Only the quote hooks have enough posts to say much, and we stopped using them. The rest are leads.
+
 One account and small numbers. Use them as examples of how to read a test, not as rules for your niche.
 
 ## What's in here
@@ -213,6 +230,7 @@ One account and small numbers. Use them as examples of how to read a test, not a
 | [`references/careful-topics.md`](skills/reel-loop/references/careful-topics.md) | Rules for health, money and legal topics |
 | [`assets/test-board.md`](skills/reel-loop/assets/test-board.md) | A one page board to copy |
 | [`scripts/score.py`](skills/reel-loop/scripts/score.py) | Scores a CSV and calls the tests |
+| [`scripts/roughcut.py`](skills/reel-loop/scripts/roughcut.py) | Cuts pauses, filler words and repeated lines, and makes captions |
 | [`assets/pixel-kit`](skills/reel-loop/assets/pixel-kit) | Makes a vertical reel from code |
 | [`docs/learning-log.md`](docs/learning-log.md) | What went wrong, why, and what we changed |
 

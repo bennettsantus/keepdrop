@@ -1,6 +1,6 @@
 {
   "name": "reel-loop",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Plan, build, score and fix short videos for small accounts. One clear test per post, and no winner until the views can back it up.",
   "author": { "name": "Bennett Santus", "url": "https://github.com/bennettsantus" },
   "homepage": "https://github.com/bennettsantus/reel-loop",

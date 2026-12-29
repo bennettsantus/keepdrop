@@ -31,6 +31,14 @@ Open this before planning any post. Keep it to one page.
 |---|---|---|
 |  |  |  |
 
+## Hook record
+
+Which kinds of hooks hold people for you. Use the middle skip rate, not the best one.
+
+| Hook type | Posts | Middle skip rate |
+|---|---|---|
+|  |  |  |
+
 ## Tied or too early
 
 | Test | Numbers | Run again? |

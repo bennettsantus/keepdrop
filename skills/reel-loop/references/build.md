@@ -45,9 +45,35 @@ What makes these look good:
 - Make the last frame flow into the first, so it loops.
 - If sizes or speeds are exaggerated, say so on screen.
 
+## Cutting a talking video
+
+Film one take and leave the mistakes in. If you mess up a line, pause and say it again.
+
+1. **Get the time of every word.** [WhisperX](https://github.com/m-bain/whisperX) does this for free: `whisperx take.mp4 --output_format json`
+2. **Look at the plan.** This changes nothing. It lists every cut and why.
+3. **Make the cut,** with captions if you want them.
+
+```bash
+python3 scripts/roughcut.py take.mp4 take.json
+python3 scripts/roughcut.py take.mp4 take.json cut.mp4 --captions
+```
+
+It takes out long pauses, words like um and uh, and lines you said twice. When a line repeats, it keeps the later take. It can't tell which one sounded better, so read the list first. If you repeat a line on purpose, add `--keep-repeats`.
+
+It also saves the new word times, so other tools can line up pictures with what you're saying.
+
+After the cut:
+
+- Add a picture each time you name something. Show the thing for as long as you talk about it.
+- Change something about every 3 seconds: a picture, a small zoom or a hard cut.
+- Captions work at 3 words or fewer, and leave just before the next one.
+- Watch it once with sound. Cuts that look fine on paper can clip a breath.
+
+These steps came from [a reel by aidendjohnston](https://www.instagram.com/reel/DegOQG6Tydw/) about editing with Claude Code. The script is our own.
+
 ## Sound
 
 - A voice should start within half a second.
 - Put sounds on the changes, not under everything.
 - Keep music well below the voice.
-- Only use sounds and music you have the rights to.
+- Only use sounds and music you have the rights to. Songs from games, shows and films usually aren't free to use.

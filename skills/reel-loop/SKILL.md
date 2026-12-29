@@ -1,6 +1,6 @@
 ---
 name: reel-loop
-description: Plan, build, score and fix short videos for Instagram Reels, TikTok and YouTube Shorts, using a test loop built for small accounts. Use when the user wants a reel idea, a hook, a script, a posting plan or a simple reel made from code, shares numbers from a post, asks why a video flopped, asks which of two versions won, or wants to know what to post next.
+description: Plan, build, score and fix short videos for Instagram Reels, TikTok and YouTube Shorts, using a test loop built for small accounts. Use when the user wants a reel idea, a hook, a script, a posting plan or a simple reel made from code, wants a talking video cut down, shares numbers from a post, asks why a video flopped, asks which of two versions won, or wants to know what to post next.
 ---
 
 # Reel Loop
@@ -15,6 +15,7 @@ Small accounts can't copy a viral page and can't trust one good day. This skill 
 | To read numbers, or pick a winner | Part 2 |
 | To know why a post flopped | Part 3 |
 | To make the video | `references/build.md` |
+| To cut a talking video | `references/build.md`, then `scripts/roughcut.py`. Show the list of cuts before making them |
 | To get started from zero | The two week plan in `references/playbook.md` |
 
 If the user has a test board, read it first. If not, copy `assets/test-board.md` and fill it in as you go. If the topic is health, money, legal or anything for kids, read `references/careful-topics.md` before writing.
