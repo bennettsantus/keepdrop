@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0, December 28, 2026
+
+- Added how to borrow a look from a free style pack, with checks for voices, labels and copying a channel too closely.
+- Added how to get creators to show what you made.
+
 ## 2.0.0, December 28, 2026
 
 - Works for any business. Each one gets its own profile and test board.

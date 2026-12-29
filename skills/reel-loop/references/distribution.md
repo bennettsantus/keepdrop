@@ -23,6 +23,15 @@ Score each channel 1 to 3 on these four questions. Go with the highest total, an
 
 Two channels done well beat five done badly.
 
+### Getting creators to show it
+
+Some creators need something new to show every week. If you make a tool, a product or anything free, you can be that thing.
+
+1. **Find 10 who already cover things like yours.** Watch their last 5 posts and note what they needed. It's often one clear line, something moving on screen and a thing to give away.
+2. **Make that kit first.** One line anyone gets, a 10 second demo and a link that works.
+3. **Write to them one at a time.** Say which of their posts made you think of them. Show the user every message before it's sent.
+4. **Keep it honest.** If they get money or a free product, the post needs a label where the rules ask for one.
+
 ## 2. Turn one idea into the right version for each place
 
 Don't post the same file everywhere and hope. Keep the idea and change the shape.

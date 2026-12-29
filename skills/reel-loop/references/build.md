@@ -45,6 +45,18 @@ What makes these look good:
 - Make the last frame flow into the first, so it loops.
 - If sizes or speeds are exaggerated, say so on screen.
 
+## Borrowing a look
+
+A free style pack can save you the build. [explainer-video](https://github.com/doorlessai/explainer-video) has more than 130 looks made in code, MIT licensed, and says each one can go vertical. We've read its code and watched its previews, but we haven't run it.
+
+Before you use any pack:
+
+- **Borrow the light, the pace and the layout.** Leave a known channel's characters, logo and exact look alone. People should be able to tell it's you.
+- **Check the voice.** Free voices often come from edge-tts, which runs on Microsoft Edge's read aloud service. We found nothing public from Microsoft that clearly allows it in videos for a business. Use your own voice, or one whose license covers it.
+- **Judge the moving previews, not the covers.** Cover art can be made separately from the video.
+- **Check every label in a science scene.** A clean 3D model can still be wrong.
+- **Test it like anything else.** Post 3 in the new look against 3 in your usual one.
+
 ## Cutting a talking video
 
 Film one take and leave the mistakes in. If you mess up a line, pause and say it again.
