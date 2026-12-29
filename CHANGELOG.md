@@ -3,6 +3,7 @@
 ## 3.0.0, December 29, 2026
 
 - Reel Loop is now KeepDrop, and the skill lives in `skills/keepdrop`.
+- New, shorter README. Our test results moved to the learning log.
 - Added `keepdrop.py`, a memory for each business. Claude reads one short brief, not the whole history.
 - A run can't finish while a post is unscored, a lesson is missing or a winner isn't being reused.
 - At most 3 open tests and 10 current rules. A new rule replaces the old one.
