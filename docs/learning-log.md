@@ -18,6 +18,8 @@ This is a small, manual version of what a recommendation system does: try someth
 | Compare with every similar post, not the best one | Avoiding cherry-picked data |
 | Treat a result from one business as a lead in the next | Not assuming a model works on new data |
 
+Want to try a real model? Read [what to do first](ideas.md#before-you-train-a-model-on-this).
+
 ## What went wrong so far
 
 ### Our cleanest test might get blocked

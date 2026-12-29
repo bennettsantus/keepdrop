@@ -249,11 +249,13 @@ One account and small numbers. Use them as examples of how to read a test, not a
 | [`references/scoring.md`](skills/reel-loop/references/scoring.md) | Cutoffs and how to read a curve |
 | [`references/careful-topics.md`](skills/reel-loop/references/careful-topics.md) | Rules for health, money and legal topics |
 | [`assets/business-profile.md`](skills/reel-loop/assets/business-profile.md) | One page about the business, to copy |
+| [`assets/posts-template.csv`](skills/reel-loop/assets/posts-template.csv) | One row per post, ready for the scoring script |
 | [`assets/test-board.md`](skills/reel-loop/assets/test-board.md) | A one page board to copy |
 | [`scripts/score.py`](skills/reel-loop/scripts/score.py) | Scores a CSV and calls the tests |
 | [`scripts/addsounds.py`](skills/reel-loop/scripts/addsounds.py) | Puts sound effects on a video at exact times and saves the credits you owe |
 | [`scripts/roughcut.py`](skills/reel-loop/scripts/roughcut.py) | Cuts pauses, filler words and repeated lines, and makes captions |
 | [`assets/pixel-kit`](skills/reel-loop/assets/pixel-kit) | Makes a vertical reel from code |
+| [`docs/ideas.md`](docs/ideas.md) | Advice we collected, what we know about it and how to test it |
 | [`docs/learning-log.md`](docs/learning-log.md) | What went wrong, why, and what we changed |
 
 ## Help make it better

@@ -54,6 +54,7 @@ Rules for hooks:
 
 - Keep it to about 9 words. Read it aloud, it should take about 3 seconds.
 - Name a moment the person is in, not a topic.
+- Don't name the topic if you can open on the odd part and hold back the reason. It still has to be true.
 - The video has to answer the hook. A hook that never pays off costs trust and watch time.
 - Any number must be real. If the user can't source it, cut it.
 - Take the structure of a hook you admire, never its words.
@@ -85,7 +86,7 @@ If a point fails, fix it or say why this post skips it. Don't tick a box that is
 
 Read `references/scoring.md`. It has the cutoffs, how to read a retention curve, and how many views a test needs.
 
-For a batch, save the numbers as a CSV and run:
+For a batch, save the numbers as a CSV and run this. `assets/posts-template.csv` has the columns. Fill in the choices, like hook type and look, before the post goes out.
 
 ```bash
 python3 scripts/score.py posts.csv

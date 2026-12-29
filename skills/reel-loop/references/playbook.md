@@ -35,6 +35,22 @@ Write 3 for every video, each a different type. Keep each to about 9 words.
 
 "I asked 20 people" only works if you asked 20 people.
 
+### Hold back the reason
+
+The same true story can open two ways. Naming the topic answers the question before anyone asks it. Start with the odd part, and save the reason for later.
+
+| Names the topic | Holds back the reason |
+|---|---|
+| I cleaned a really dirty window. | This house got brighter and nobody touched the lights. |
+| Sleep matters when you diet. | You lost 6 pounds. Only about 1 was fat. |
+| We changed our pricing page. | We deleted one line and people started replying. |
+
+- Everything in it has to be true. Don't invent a reaction or make it bigger than it was.
+- Give the reason by the middle of the video, not in the caption or in part 2.
+- If the reason is boring, pick another story. A big opening with a small answer costs trust.
+
+This came from [a reel by it.iss.joao](https://www.instagram.com/reel/DgYgDxbx_Ez/). We're testing it, so treat it as an idea for now.
+
 What to watch for:
 
 - **Group openers.** "If you're a..." gives people a reason to leave when it isn't them. Ours have been weak so far, but we changed the visual style on the same posts, so it isn't a clean result.

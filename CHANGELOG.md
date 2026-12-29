@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.2.0, December 28, 2026
+
+- Added a page of [ideas we collected](docs/ideas.md), what we know about each and how to test it.
+- Added `posts-template.csv`, one row per post, for the scoring script or your own model.
+- Added what to do before training a model on a small account's posts.
+- Added hold back the reason, a way to rewrite the first line of a story.
+
 ## 2.1.0, December 28, 2026
 
 - Added how to borrow a look from a free style pack, with checks for voices, labels and copying a channel too closely.
